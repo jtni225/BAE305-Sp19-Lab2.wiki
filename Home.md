@@ -23,6 +23,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 4. The two line followers are then placed in the line follow mount and mounted to the front of the vehicle as shown as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7926.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7927.jpg)
 5. The jumper cables were then attached with a black wire on GND, a red wire on VCC, and a white wire on OUT for each line follow as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925%20copy.jpg)
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
