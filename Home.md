@@ -14,6 +14,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 2. The Front Motor Mounts are then attached to the motors via the protruding eyelet on the front of each  Motor ensuring the rounded sides are facing the direction as the rear motor mounts as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7922.jpg)
 3. The motor assemblies are then attached to the bottom chassis plate by snapping them into the horizontal slots on each side of the plate, shown below. The wheels are then attached to the motors.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7923.jpg) ![](
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
