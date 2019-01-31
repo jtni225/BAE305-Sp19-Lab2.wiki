@@ -12,6 +12,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 1. The rear motor mounts are slid over the side of both motors being careful to not pinch the wires. The mounts are then turned and snapped into place with the wires centered in the gap in the mount mount as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Picture1.png)![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-01-31%20at%201.08.01%20AM.png)
 2. The Front Motor Mounts are then attached to the motors via the protruding eyelet on the front of each  Motor ensuring the rounded sides are facing the direction as the rear motor mounts as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7922.jpg)
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
