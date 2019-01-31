@@ -26,6 +26,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925%20copy.jpg)
 6. The four batteries were inserted into the battery holder which was attached to the bottom chassis plate with the battery pack clip as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7929.jpg)
+7. The nub caster was then attached to the bottom of the bottom chassis plate as shown.
+![](
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
