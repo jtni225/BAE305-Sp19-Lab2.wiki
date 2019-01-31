@@ -5,7 +5,12 @@
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+The materials used to construct the vehicle are as follows
+1. 2 rear motor mounts
+2. 2 front motor mounts
+3. 2 motors
+4. bottom chassis plate
+5. 2 wheels
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
@@ -15,6 +20,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7922.jpg)
 3. The motor assemblies are then attached to the bottom chassis plate by snapping them into the horizontal slots on each side of the plate, shown below. The wheels are then attached to the motors.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7923.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7924.jpg)
+4. The two line followers are then placed in the line follow mount and mounted to the front of the vehicle as shown as shown.
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
