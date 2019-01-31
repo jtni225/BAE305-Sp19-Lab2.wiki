@@ -28,6 +28,13 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7929.jpg)
 7. The nub caster was then attached to the bottom of the bottom chassis plate as shown.
 ![](
+8. The four side struts were then inserted into the four corner slots on the bottom chassis plate as shown.
+9. The cables for the left line follower and left motor were then routed through the left hole in the top chassis plate while the cables for the right motor and right line follower were routed through the right hole and the top chassis plate was attached as shown.
+10. Two four by four headers were then soldered onto the power supply board on opposite sides pointing downwards as shown.
+11. One one by two header was soldered onto the power supply pointing upwards as shown.
+12. Using the adhesive the full breadboard was mounted to the front of the vehicle with the power supply placed on one side of the board with both two by two header pins inserted into the power and ground rails as shown.
+13. The TB6612 h-board was then inserted into the center of the bread board ensuring each pin is inserted into a separate rail as shown.
+14.
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
