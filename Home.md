@@ -21,6 +21,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 3. The motor assemblies are then attached to the bottom chassis plate by snapping them into the horizontal slots on each side of the plate, shown below. The wheels are then attached to the motors.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7923.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7924.jpg)
 4. The two line followers are then placed in the line follow mount and mounted to the front of the vehicle as shown as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925.jpg) ![](
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
