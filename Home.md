@@ -20,7 +20,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7922.jpg)
 3. The motor assemblies are then attached to the bottom chassis plate by snapping them into the horizontal slots on each side of the plate, shown below. The wheels are then attached to the motors.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7923.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7924.jpg)
-4. The two line followers are then placed in the line follow mount and mounted to the front of the vehicle as shown as shown.
+4. The two line followers are then placed in the line follow mount and mounted to the front of the bottom chassis plate as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7926.jpg) ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7927.jpg)
 5. The jumper cables were then attached with a black wire on GND, a red wire on VCC, and a white wire on OUT for each line follow as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7925%20copy.jpg)
