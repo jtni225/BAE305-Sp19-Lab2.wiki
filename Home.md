@@ -34,7 +34,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 11. One one by two header was soldered onto the power supply pointing upwards as shown.
 12. Using the adhesive the full breadboard was mounted to the front of the vehicle with the power supply placed on one side of the board with both two by two header pins inserted into the power and ground rails as shown.
 13. The TB6612 h-board was then inserted into the center of the bread board ensuring each pin is inserted into a separate rail as shown.
-14.
+14. The redboard was then installed onto the top chassis plate as shown.
+15. The boards were then wired as specified in the chart below.
+16. The battery cable was connected to the power supply board and the vehicle was powered on.
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
