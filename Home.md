@@ -40,7 +40,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7933.jpg)
 13. The TB6612 h-board was then inserted into the center of the bread board ensuring each pin is inserted into a separate rail as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7933%20copy.jpg)
-14. The redboard was then installed onto the top chassis plate as shown.
+14. The RedBoard was then installed onto the top chassis plate as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7932.jpg)
 15. The boards were then wired as specified in the chart below.
 16. The battery cable was connected to the power supply board and the vehicle was powered on.
 # Test Equipment
