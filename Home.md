@@ -37,7 +37,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 11. One one by two header was soldered onto the power supply pointing upwards as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7935.jpg)
 12. Using the adhesive the full breadboard was mounted to the front of the vehicle with the power supply placed on one side of the board with both two by two header pins inserted into the power and ground rails as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7933.jpg)
 13. The TB6612 h-board was then inserted into the center of the bread board ensuring each pin is inserted into a separate rail as shown.
+![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/IMG_7933%20copy.jpg)
 14. The redboard was then installed onto the top chassis plate as shown.
 15. The boards were then wired as specified in the chart below.
 16. The battery cable was connected to the power supply board and the vehicle was powered on.
