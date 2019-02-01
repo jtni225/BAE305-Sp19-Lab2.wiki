@@ -43,5 +43,7 @@ List multimeters and other equipment used for testing and creating results.
 How did you test the system to get your results
 # Test Results
 What are your results?
+The result of this project was a working robot that successfully responded to the test program. 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Our largest deviation from the instructions was our choice of wires. Instead of using a M/M and then F/F connection as instructed, we used one M/F connection to simplify our design. Another important decision was the orientation of our arduino board. 
