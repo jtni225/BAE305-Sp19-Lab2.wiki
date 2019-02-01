@@ -16,6 +16,7 @@ The materials used to construct the vehicle are as follows
 9. Battery Pack/Batteries
 10. Power cord
 11. Soldering Iron Kit
+12. Line Sensors
 # Assembly Procedures
 1. The rear motor mounts are slid over the side of both motors being careful to not pinch the wires. The mounts are then turned and snapped into place with the wires centered in the gap in the mount mount as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Picture1.png)![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-01-31%20at%201.08.01%20AM.png)
