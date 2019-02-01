@@ -2,18 +2,21 @@
 
 # By: Amelia Bolin, James Nichols and Thomas Ruggles
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+Lab 2 focuses on the build of a line-sensor robot that moves along a line using sensors on the bottom of the body, two motors that power two wheels, and an arduino board. There are many other parts to the build in order for the robot to function successfully. Proper assembly is crucial to the performance of any motorized machine, even if the action requested of it is automated. Below are the assemble procedures for the robot, as well as the soldering portion of the build.
 # Materials
 The materials used to construct the vehicle are as follows
-1. 2 rear motor mounts
-2. 2 front motor mounts
-3. 2 motors
-4. bottom chassis plate
-5. 2 wheels
+1. 2 Rear Motor Mounts
+2. 2 Front Motor Mounts
+3. 2 Motors
+4. Bottom/Top Chassis Plate
+5. 2 Wheels
+6. 4 Spacers
+7. M/F Connection Wires (Various Colors)
+8. Arduino Board
+9. Battery Pack/Batteries
+10. Power cord
+11. Soldering Iron Kit
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. The rear motor mounts are slid over the side of both motors being careful to not pinch the wires. The mounts are then turned and snapped into place with the wires centered in the gap in the mount mount as shown.
 ![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Picture1.png)![](https://github.com/jtni225/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-01-31%20at%201.08.01%20AM.png)
 2. The Front Motor Mounts are then attached to the motors via the protruding eyelet on the front of each  Motor ensuring the rounded sides are facing the direction as the rear motor mounts as shown.
