@@ -45,9 +45,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 15. The boards were then wired as specified in the chart below.
 16. The battery cable was connected to the power supply board and the vehicle was powered on.
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+Code supplied by Dr. Dvorak was used to test if the robot functioned once the build was complete
 # Test Procedures
-How did you test the system to get your results
+Dr. Dvorak connected the robot to his laptop via the USB port on the RedBoard and uploaded the test code. The robot was then powered on and observed for motion and change in wheel velocity in response to inputs from the line sensors.
 # Test Results
 The result of this project was a working robot that successfully responded to the test program. 
 # Discussion
